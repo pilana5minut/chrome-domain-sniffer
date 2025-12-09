@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Domain Sniffer (full)",
+  "version": "1.0",
+  "description": "Собирает все домены, к которым обращается браузер (через webRequest).",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "clipboardWrite",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png"
+  }
+}

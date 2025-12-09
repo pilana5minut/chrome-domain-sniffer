@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Domain Sniffer</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        width: 360px;
+        padding: 10px;
+      }
+      #controls {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      button {
+        padding: 6px 8px;
+      }
+      pre {
+        white-space: pre-wrap;
+        background: #f7f7f7;
+        padding: 8px;
+        height: 240px;
+        overflow: auto;
+        border: 1px solid #ddd;
+      }
+      .muted {
+        color: #666;
+        font-size: 12px;
+        margin-top: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Собранные домены</h3>
+    <div id="controls">
+      <button id="refresh">Получить</button>
+      <button id="copy">Копировать (Happ)</button>
+      <button id="clear">Очистить</button>
+    </div>
+    <pre id="output">(Нажми «Получить»)</pre>
+    <div class="muted">Расширение собирает все типы сетевых запросов через webRequest.</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
